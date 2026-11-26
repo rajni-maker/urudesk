@@ -113,7 +113,7 @@ export default async function TicketPage({
 
       {flags.created && (
         <p role="status" className="mb-4 rounded-xl border border-[#22c55e]/30 bg-[#22c55e]/10 px-4 py-3 text-sm text-[#86efac]">
-          Ticket #{t.number} created. We&apos;ve notified the support team and will reply here and by email.
+          We&apos;ve notified the support team and will reply here and by email.
         </p>
       )}
       {flags.attachments === "failed" && (
