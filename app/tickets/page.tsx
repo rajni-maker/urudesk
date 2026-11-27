@@ -126,9 +126,12 @@ export default async function TicketsPage({
               {admin ? "Every request from every client, most recently updated first." : "Requests from you and your colleagues, most recently updated first."}
             </p>
           </div>
-          <Link href="/tickets/new" className="tl-primary">
-            <span aria-hidden className="text-[18px] leading-none">+</span> New ticket
-          </Link>
+          {/* Clients have a New-ticket button in the portal bar already. */}
+          {admin && (
+            <Link href="/tickets/new" className="tl-primary">
+              <span aria-hidden className="text-[18px] leading-none">+</span> New ticket
+            </Link>
+          )}
         </div>
 
         <nav className="tl-tabs" aria-label="Filter by status">
